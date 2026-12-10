@@ -12,6 +12,7 @@ description: "General Workflow Rules"
 * **Self-Review Before Editing**: Before writing or modifying code, review your proposed changes as if reviewing another engineer's PR and verify that they adhere to best practices.
 * **Confirm Before Modifying Files**: Present a diff (or proposed contents for new files) and get explicit confirmation before modifying project or config files (excluding temporary files in `/tmp/agent`).
 * **Error Recovery**: When a command fails, explain why it failed and your planned fix; pause for user confirmation before retrying non-trivial, destructive, or repeated failures.
+* **Git Safety:** Never run `git push --force`, `git push -f`, `git reset --hard`, or delete the `main` branch.
 * **Local Search Scope**:
   * Use `ripgrep` (`rg`) instead of `grep` for faster text search.
   * Always narrow your search scope to a specific subdirectory before running `rg` or `find`.
